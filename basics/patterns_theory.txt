@@ -1,0 +1,6 @@
+
+**********For the star pattern*********
+1. for the outer loop , count the number of rows
+2. for the inner loop, count the number of columns and somehow connect them to the rows 
+3. print the '*' in the inner loop
+4. observe symmertry [optional]
