@@ -42,4 +42,5 @@ int main()
     cout << "enter your number ";
     cin >> t;
     butterfly(t);
+    return 0;
 }
