@@ -1,7 +1,7 @@
 #include <iostream>
 using namespace std;
 
-int digitcounter (int n){
+void digitcounter (int n){
     int counter = 0;
     while (n>0)
     {
