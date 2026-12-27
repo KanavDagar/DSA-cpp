@@ -21,11 +21,13 @@ void countOddDigit(int n)
 }
 void ReverseNumber (int n){
     cout << "The number in reverse is ";
+    int reversenumber = 0;
     while (n>0){
         int lastdigit = n%10;
-        cout<<lastdigit;
+        reversenumber = (reversenumber * 10) + lastdigit;
         n = n/10;
     }
+    cout<<reversenumber;
 }
 
 int main()
